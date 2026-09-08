@@ -8,7 +8,7 @@ Soy **g31w0fw0rld**. Hago software y userscripts, y comparto guías y contenido 
 
 ## 🧩 Userscripts
 
-Install with [Tampermonkey](https://www.tampermonkey.net/). Each one ships screenshots and a full description of what it does in its README, in English and Spanish, and the ones with a panel explain the same inside the page. / Instálalos con [Tampermonkey](https://www.tampermonkey.net/). Cada uno trae capturas y la descripción completa de sus funciones en su README, en inglés y español, y los que tienen panel explican lo mismo dentro de la página.
+Install them with a userscript manager: [Violentmonkey](https://violentmonkey.github.io/) (open source, Chrome/Edge/Firefox) or [Tampermonkey](https://www.tampermonkey.net/). On Chrome and Edge, also turn on **Allow user scripts** on the extension's own page in `chrome://extensions` — without it nothing runs. Each one ships screenshots and a full description of what it does in its README, in English and Spanish, and the ones with a panel explain the same inside the page. / Instálalos con un gestor de userscripts: [Violentmonkey](https://violentmonkey.github.io/) (código abierto, Chrome/Edge/Firefox) o [Tampermonkey](https://www.tampermonkey.net/). En Chrome y Edge, activa además **Allow user scripts** en la página de la propia extensión en `chrome://extensions`; sin eso no se ejecuta nada. Cada uno trae capturas y la descripción completa de sus funciones en su README, en inglés y español, y los que tienen panel explican lo mismo dentro de la página.
 
 ### 🎮 Stores & prices / Tiendas y precios
 
